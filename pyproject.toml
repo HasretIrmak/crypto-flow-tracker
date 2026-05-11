@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "crypto-flow-tracker"
+version = "0.1.0"
+description = "Real-time crypto market intelligence pipeline"
+authors = ["Hasret Irmak Baran"]
+readme = "README.md"
+
+packages = [
+    { include = "ingestion" },
+    { include = "processing" },
+    { include = "transformation" },
+    { include = "orchestration" },
+    { include = "serving" }
+]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+websockets = "^16.0"
+python-dotenv = "^1.2.2"
+requests = "^2.33.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+black = "^24.0.0"
+isort = "^5.13.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

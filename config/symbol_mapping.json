@@ -1,0 +1,22 @@
+{
+  "BTCUSDT": "bitcoin",
+  "ETHUSDT": "ethereum",
+  "BNBUSDT": "binancecoin",
+  "SOLUSDT": "solana",
+  "XRPUSDT": "ripple",
+  "ADAUSDT": "cardano",
+  "DOGEUSDT": "dogecoin",
+  "AVAXUSDT": "avalanche-2",
+  "DOTUSDT": "polkadot",
+  "LINKUSDT": "chainlink",
+  "MATICUSDT": "matic-network",
+  "LTCUSDT": "litecoin",
+  "BCHUSDT": "bitcoin-cash",
+  "UNIUSDT": "uniswap",
+  "ATOMUSDT": "cosmos",
+  "ARBUSDT": "arbitrum",
+  "OPUSDT": "optimism",
+  "NEARUSDT": "near",
+  "APTUSDT": "aptos",
+  "FILUSDT": "filecoin"
+}
